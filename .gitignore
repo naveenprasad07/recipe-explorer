@@ -1,0 +1,73 @@
+################################
+# OS / Editor files
+################################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
+*.iml
+
+################################
+# Backend — recipe-api (Java / Spring Boot)
+################################
+recipe-api/target/
+recipe-api/out/
+recipe-api/build/
+
+
+recipe-api/mvnw.cmd
+recipe-api/mvnw
+recipe-api/HELP.md
+
+# Gradle
+recipe-api/.gradle/
+recipe-api/gradlew
+recipe-api/gradlew.bat
+
+# Maven wrapper
+recipe-api/.mvn
+
+# Spring Boot local configs
+recipe-api/application-local.yml
+recipe-api/application-local.properties
+
+# JVM crash logs
+hs_err_pid*
+
+################################
+# Frontend — recipe-frontend (React)
+################################
+recipe-frontend/node_modules/
+
+# Build outputs
+recipe-frontend/dist/
+recipe-frontend/build/
+
+# Environment variables
+recipe-frontend/.env
+recipe-frontend/.env.local
+recipe-frontend/.env.development.local
+recipe-frontend/.env.test.local
+recipe-frontend/.env.production.local
+
+# Logs
+recipe-frontend/npm-debug.log*
+recipe-frontend/yarn-debug.log*
+recipe-frontend/yarn-error.log*
+recipe-frontend/pnpm-debug.log*
+
+################################
+# Testing
+################################
+recipe-frontend/coverage/
+
+################################
+# Java artifacts
+################################
+*.class
+*.jar
+*.war
+*.ear
