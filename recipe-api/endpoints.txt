@@ -1,0 +1,5 @@
+GET /api/recipes?page=2&limit=5
+/api/recipes/search?title=pasta
+/api/recipes/search?rating=>=4
+/api/recipes/search?calories=<=300
+/api/recipes/search?cuisine=Indian&rating=>4&total_time=<30
